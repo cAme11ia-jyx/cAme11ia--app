@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "1.6.3",
+  "versionCode": 66,
+  "versionName": "1.6.4",
   "channel": "release",
-  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.6.3/yike-1.6.3.apk",
-  "size": 289293,
-  "sha256": "79dd19e06ddfa3429becd4dc7a71d0be8004c26ae530ed5a13781789b8d36ec9",
-  "notes": "1. 更新通道迁到 GitHub：以后在 App 内点「检查更新」即可直接下载安装，不再依赖空间站\n2. 更新服务器连不上时，检查更新弹层里也能修改更新地址（旧版只给「重试」，会卡死）\n3. 只需手动装这一次 1.6.3，以后所有更新都在 App 内完成",
-  "publishedAt": "2026-11-18 12:40"
+  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.6.4/yike-1.6.4.apk",
+  "size": 301581,
+  "sha256": "c23b5a533f83dc448250ebac2a8ec701546127caf4d3ea80166116801520c6bb",
+  "notes": "1. 修「批量评价跑一半就停」：个别课教务不给问卷（HTTP 500/空内容）不再被算成线路故障，跳过继续\n2. 每条失败自动重试一次；软失败连续 5 条才停（原为 3 条）\n3. 批量期间屏幕保持常亮，避免熄屏后 WebView 定时器被挂起导致成片超时\n4. 每次提交换一个干净的离屏 WebView 并加序列号校验，迟到的结果不再算到下一条头上；超时 30→45 秒\n5. 「在一节课程中累计播放视频时间是否超过20分钟」这类判断题一律填「否」\n6. 结束页失败清单可滚动，失败的课与原因一次看全",
+  "publishedAt": "2026-12-02 00:04"
 }
