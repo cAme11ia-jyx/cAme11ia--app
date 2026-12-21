@@ -1,17 +1,17 @@
 {
-  "versionCode": 78,
-  "versionName": "1.0.4",
+  "versionCode": 79,
+  "versionName": "1.0.5",
   "channel": "release",
-  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.4/yike-1.0.4.apk",
-  "size": 6758576,
-  "sha256": "32ec4a98d22da1c96a551890c9f3fff442dbfd9813a344337697e66c3526acc9",
+  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.5/yike-1.0.5.apk",
+  "size": 6758580,
+  "sha256": "d1ceb20b9789c730dacb93df23602f888cf69240ad533945d6fc1ef39d4b77d7",
   "delta": {
-    "baseVersionCode": 77,
-    "baseSha256": "8122acfe7bea5a447ad965927c72a676ebf1bbc316393aba2456e1766c23f097",
-    "size": 1601743,
-    "sha256": "bef32802660a2a751bff1afe2fce79e9a323d229934aa5e6edce7aabd8e6ab2a",
-    "url": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.4/yike-1.0.4-from-77.patch"
+    "baseVersionCode": 78,
+    "baseSha256": "32ec4a98d22da1c96a551890c9f3fff442dbfd9813a344337697e66c3526acc9",
+    "size": 1601747,
+    "sha256": "b5733c0c332929708bec75cd64341a747d3f4a2202f9185905b63276953b4919",
+    "url": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.5/yike-1.0.5-from-78.patch"
   },
-  "notes": "1. 更新方式进一步精简：改用「滚动校验」增量补丁，只下载真正变化的内容，不再因为安装包大小有一点变化就变成几乎整包下载。\n2. 1.0.4 起从 1.0.3 升级仅需下载约 1.5 MB（完整包约 6.4 MB），节省约 76%。\n3. 安装包校验更严格：补丁和拼装后的安装包都会做 SHA-256 校验，校验不通过会自动回退完整下载。\n4. 「考试安排」「结课评价」保持按学期分组的折叠展示。\n5. 其他细节优化与稳定性提升。",
-  "publishedAt": "2026-12-21 12:36"
+  "notes": "1. 修复「近期」课程卡片错位：授课老师姓名较长时不再挤压课程标题，卡片高度恢复正常。\n2. 老师姓名改为单行省略展示，课程名称与时间地点排版更稳定。\n3. 其余功能与增量更新保持不变。",
+  "publishedAt": "2026-12-21 12:41"
 }
