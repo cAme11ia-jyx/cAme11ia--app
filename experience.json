@@ -1,17 +1,17 @@
 {
-  "versionCode": 96,
-  "versionName": "1.0.9",
+  "versionCode": 97,
+  "versionName": "1.1.0",
   "channel": "experience",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.9.apk",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.0.apk",
   "size": 6758604,
-  "sha256": "5a8fea1ba237223d906e2e622844769d903916d35c57a1dffcb3193d280d3276",
+  "sha256": "dbd68ebc94c906886d5e76cf04d3e4055f1364996bbb2d095380fd4547a289b1",
   "delta": {
-    "baseVersionCode": 95,
-    "baseSha256": "9b5a912087d7c7266a1c57d367a9f802a25706592e83dee72ef32cb2c83ea3ff",
-    "size": 1601771,
-    "sha256": "3d31509fa5f097b7099f57e6de7430b500f2209a179ebabb300276c5e5337c36",
-    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.9-from-95.patch"
+    "baseVersionCode": 96,
+    "baseSha256": "5a8fea1ba237223d906e2e622844769d903916d35c57a1dffcb3193d280d3276",
+    "size": 1585405,
+    "sha256": "c63e68cf85fa49ad3854d98a5e899cd7e7535f49069939c2a034f8c8533db963",
+    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.0-from-96.patch"
   },
-  "notes": "1. 修复体验版内检测不到新更新的问题：体验版不再沿用旧 WebView 个性化版遗留在本机的自定义更新地址，固定读取 experience.json。\n2. 读取更新清单时自动绕过 raw.githubusercontent.com 的 CDN 缓存；若 raw 连接失败，自动回退到 jsDelivr 镜像。\n3. 同步更新我的页面版本号胶囊为 v1.0.9。",
-  "publishedAt": "2026-12-21 16:10"
+  "notes": "1. 体验版更新源迁移到独立仓库 dayi-jingcheng-experience，后续体验版更新不再写入正式版仓库。\n2. 延续「我的」页面 UI/UX 优化：统一卡片规范、分段式外观设置、更紧凑的关于卡片与设置列表组。\n3. 更新清单读取继续支持绕过 raw 缓存与 jsDelivr 镜像回退，体验版与正式版可同时安装。",
+  "publishedAt": "2026-12-21 16:17"
 }
