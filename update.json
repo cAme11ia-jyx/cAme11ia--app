@@ -1,10 +1,10 @@
 {
-  "versionCode": 75,
-  "versionName": "1.0.1",
+  "versionCode": 76,
+  "versionName": "1.0.2",
   "channel": "release",
-  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.1/yike-1.0.1.apk",
+  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.2/yike-1.0.2.apk",
   "size": 6742196,
-  "sha256": "48db10a2fd30cffe72e8912e353fdea9d0d9d0a1866d4a9a6f38db95753f465a",
-  "notes": "1. 课表页压缩为一屏：去掉页面长滚动，底部导航不再遮挡课表\n2. 课表网格按屏幕剩余高度自适应行高，12 节课一屏看完\n3. 左侧节次轴只保留「节次 + 开始时间」，文字不再挤压重叠\n4. 顶部品牌栏、今日卡片、周次条整体收紧；正常缓存状态不再单独占一行，去掉底部重复的课程图例（点课程块可看完整信息）",
-  "publishedAt": "2026-12-21 12:13"
+  "sha256": "b2963fef113a2dd5699e85f7d0f49628ae1a48d5462dca12976b7755c66b90bf",
+  "notes": "1. 课表左侧节次轴恢复「开始时间 + 结束时间」完整显示，行高足够不挤压\n2. 新增增量更新：以后更新只下载变化的部分（约 1.5 MB），不再每次下载 6.5 MB 完整安装包\n   - 装好这一版 1.0.2 后开始生效；1.0.1 升到 1.0.2 仍需完整包\n   - 更新弹窗会显示本次增量大小；拼装后校验 sha256，校验不过自动回退完整下载\n3. 其余界面与功能保持不变",
+  "publishedAt": "2026-12-21 12:23"
 }
