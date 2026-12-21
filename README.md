@@ -15,8 +15,8 @@
 ### 体验版
 
 - **`experience.json`** —— 体验版 App「检查更新」读取的清单：[查看清单](experience.json) · [直链](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/experience.json)
-- **当前体验版**：`1.0.6`（versionCode 93，包名 `app.yike.timetable.personal`，应用名「大医精诚·体验版」，可与正式版同时安装）—— [下载体验版 APK](https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.6/yike-experience-1.0.6.apk)
-- **旧 WebView 个性化版升级**：已安装的旧个性化版可直接在 App 内「检查更新」，会读取旧清单 `cAme11ia-personal-cdn/personal.json`（versionCode 已提到 93）并覆盖安装为本体验版；升级后由本仓库 `experience.json` 接管后续更新。
+- **当前体验版**：`1.0.7`（versionCode 94，包名 `app.yike.timetable.personal`，应用名「大医精诚·体验版」，图标底色与正式版一致，可与正式版同时安装）—— [下载体验版 APK](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.7.apk)
+- **旧 WebView 个性化版升级**：已安装的旧个性化版可直接在 App 内「检查更新」，会读取旧清单 `cAme11ia-personal-cdn/personal.json`（versionCode 已提到 94）并覆盖安装为本体验版；升级后由本仓库 `experience.json` 接管后续更新。
 - 后续更新先发布到体验版，测试通过后再同步正式版与 `update.json`。
 
 ## 功能特性
@@ -31,6 +31,7 @@
 
 ## 版本记录
 
+- **1.0.7**（体验版 vc94）：体验版应用图标底色改为与正式版一致的校徽绿；App 内去掉「原生版」字样；延续 1.0.6 简洁界面。正式版尚未同步。
 - **1.0.6**（正式版 vc80 / 体验版 vc93）：界面配色整体简化，移除渐变、光晕与液态玻璃高光；今日卡片、课程色块、底部导航栏改为纯色扁平风格，课程色板改为柔和低饱和配色；App 内移除「原生版」字样；恢复个性化的体验版通道（独立包名与 `experience.json`），后续更新先发体验版；旧 WebView 个性化版可在 App 内直接升级到体验版。
 - **1.0.5**（vc79）：修复「近期」课程卡片错位——老师姓名较长时挤压标题导致卡片异常拉高；老师标签限定最大宽度并单行省略。
 - **1.0.4**（vc78）：增量更新改用滚动校验（rsync 式）操作流补丁，只下载真正变化的内容；从 1.0.3 升级约 1.5 MB，节省约 76%；补丁与拼装结果双重 SHA-256 校验。
