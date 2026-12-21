@@ -2,13 +2,13 @@
 
 右江民族医学院「大医精诚」课表 App（原生 Android 版）的发布仓库。
 
-当前版本：**1.0.5 / versionCode 79**（Kotlin + Jetpack Compose）
+当前版本：**1.0.6 / versionCode 80**（Kotlin + Jetpack Compose）
 
 ## 下载与更新
 
 - **`update.json`** —— App「检查更新」读取的清单：[查看清单](update.json) · [直链](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/update.json)
-- **最新版本**：`v1.0.5` —— [Release 页面](https://github.com/cAme11ia-jyx/cAme11ia--app/releases/tag/v1.0.5) · [下载 APK](https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.5/yike-1.0.5.apk)
-- **增量更新**：从上一版升级时 App 会优先下载差量补丁（如 `yike-1.0.5-from-78.patch`，约 1.5 MB，节省约 76%），在本地与已安装的旧包拼回完整 APK 并做 SHA-256 校验；校验不通过或不适用时自动回退完整包下载。
+- **最新版本**：`v1.0.6` —— [Release 页面](https://github.com/cAme11ia-jyx/cAme11ia--app/releases/tag/v1.0.6) · [下载 APK](https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.6/yike-1.0.6.apk)
+- **增量更新**：从上一版升级时 App 会优先下载差量补丁（如 `yike-1.0.6-from-79.patch`，约 1.5 MB，节省约 76%），在本地与已安装的旧包拼回完整 APK 并做 SHA-256 校验；校验不通过或不适用时自动回退完整包下载。
 - 作者版 App 内置本仓库的 `update.json` 地址，在 App 内点「检查更新」即可下载并覆盖安装。
 - 这是一条**公开直链**：不设提取码、不需要登录，任何拿到地址的人都能下载。
 
@@ -19,11 +19,12 @@
 - 课表一屏展示，左侧节次含开始 / 结束时间；今日课程卡片与 7 天「近期课程」
 - 成绩 / 考试安排 / 结课评价均按学期分组，可折叠展开
 - 支持课程详情查看、结课评价问卷提交、课表导出到系统日历
-- 界面：C5GAME 风格浅色主题 + 无边框悬浮胶囊 dock + 校徽图标 + 液态玻璃质感，支持浅色 / 深色 / 跟随系统
+- 界面：参考 Material 3 / Now in Android 的中性色设计——灰白底、纯白卡片、细描边、单一橙色强调，支持浅色 / 深色 / 跟随系统
 - 应用内检查更新，支持增量补丁与完整包两种方式
 
 ## 版本记录
 
+- **1.0.6**（vc80）：界面配色整体简化，移除渐变、光晕与液态玻璃高光；今日卡片、课程色块、底部导航栏改为纯色扁平风格，课程色板改为柔和低饱和配色。
 - **1.0.5**（vc79）：修复「近期」课程卡片错位——老师姓名较长时挤压标题导致卡片异常拉高；老师标签限定最大宽度并单行省略。
 - **1.0.4**（vc78）：增量更新改用滚动校验（rsync 式）操作流补丁，只下载真正变化的内容；从 1.0.3 升级约 1.5 MB，节省约 76%；补丁与拼装结果双重 SHA-256 校验。
 - **1.0.3**（vc77）：「考试安排」「结课评价」按学期分组并支持折叠展开，与成绩查询界面保持一致。
