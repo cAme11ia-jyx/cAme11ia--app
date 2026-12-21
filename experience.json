@@ -1,0 +1,10 @@
+{
+  "versionCode": 80,
+  "versionName": "1.0.6",
+  "channel": "experience",
+  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.6/yike-experience-1.0.6.apk",
+  "size": 6742220,
+  "sha256": "324f724b075a57bd46c7fcc84330b5df34eeabef60b2fcefa6fb82daf83e4ddf",
+  "notes": "1. 界面配色整体简化，参考 Material 3 / Now in Android 的中性色设计：灰白底 + 纯白卡片 + 细描边 + 单一橙色强调。\n2. 移除橙色/蓝色环境光晕、液态玻璃渐变高光、按钮与卡片渐变，界面更干净耐看。\n3. 今日课程卡改为简洁白卡样式；课表课程块改为纯色扁平色块；底部导航栏改为细描边纯色胶囊 + 主色选中态。\n4. 课程色板调整为更柔和的低饱和配色；浅色与深夜模式同步优化。\n5. 其余功能与增量更新保持不变。",
+  "publishedAt": "2026-12-21 15:01"
+}
