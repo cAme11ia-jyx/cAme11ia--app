@@ -1,10 +1,10 @@
 {
-  "versionCode": 74,
-  "versionName": "1.0.0",
+  "versionCode": 75,
+  "versionName": "1.0.1",
   "channel": "release",
-  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.0/yike-1.0.0.apk",
-  "size": 6742192,
-  "sha256": "75ffc4be8956f3737e9471e5f67090f575c15fd719f7c8b8b146e95bcc701cf5",
-  "notes": "全新原生版（Kotlin + Jetpack Compose）重写，版本号重置为 1.0.0。\n\n1. 原生重写：不再使用 WebView，启动更快、滑动更跟手，安装包更小\n2. 界面按 C5GAME 风格重构：浅色底 + 橙色强调，底部悬浮胶囊导航（无边框玻璃质感），品牌图标换为校徽\n3. 「我的」页精简：只保留账号、外观、导出日历、版本更新、关于\n4. 新增深夜模式：浅色 / 深夜 / 自动（跟随系统）三档可切换\n5. 修复周次与上课时间显示：自动校正当前周次，不再出现负数周\n6. 保留自动同步课表、批量评价、导出日历、「检查更新」功能；更新通道仍指向本仓库，后续可在 App 内直接升级",
-  "publishedAt": "2026-12-21 11:56"
+  "apkUrl": "https://github.com/cAme11ia-jyx/cAme11ia--app/releases/download/v1.0.1/yike-1.0.1.apk",
+  "size": 6742196,
+  "sha256": "48db10a2fd30cffe72e8912e353fdea9d0d9d0a1866d4a9a6f38db95753f465a",
+  "notes": "1. 课表页压缩为一屏：去掉页面长滚动，底部导航不再遮挡课表\n2. 课表网格按屏幕剩余高度自适应行高，12 节课一屏看完\n3. 左侧节次轴只保留「节次 + 开始时间」，文字不再挤压重叠\n4. 顶部品牌栏、今日卡片、周次条整体收紧；正常缓存状态不再单独占一行，去掉底部重复的课程图例（点课程块可看完整信息）",
+  "publishedAt": "2026-12-21 12:13"
 }
