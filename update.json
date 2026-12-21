@@ -1,17 +1,17 @@
 {
-  "versionCode": 80,
-  "versionName": "1.0.6",
+  "versionCode": 81,
+  "versionName": "1.0.7",
   "channel": "release",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.6.apk",
-  "size": 6742196,
-  "sha256": "1139493810039e54ecc2bc9d027e4d75b26ee28c75032fbdce8df4d5b177efe2",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.7.apk",
+  "size": 6758580,
+  "sha256": "b7bed0f92ee0bcfc86e7139483584ac98c6bee5f38254e5565a41bda81f72739",
   "delta": {
-    "baseVersionCode": 79,
-    "baseSha256": "d1ceb20b9789c730dacb93df23602f888cf69240ad533945d6fc1ef39d4b77d7",
-    "size": 1585363,
-    "sha256": "5510783d8964f93e9ae3acdda9f5c2237317657e7cea7ba57167773cee83a4a6",
-    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.6-from-79.patch"
+    "baseVersionCode": 80,
+    "baseSha256": "1139493810039e54ecc2bc9d027e4d75b26ee28c75032fbdce8df4d5b177efe2",
+    "size": 1601747,
+    "sha256": "30b22b155a3424c048f53a4794fb4e9851fda419cfb2d9f3b7af8ab3beb7a89a",
+    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.7-from-80.patch"
   },
-  "notes": "1. 界面配色整体简化，参考 Material 3 / Now in Android 的中性色设计：灰白底 + 纯白卡片 + 细描边 + 单一橙色强调。\n2. 移除橙色/蓝色环境光晕、液态玻璃渐变高光、按钮与卡片渐变，界面更干净耐看。\n3. 今日课程卡改为简洁白卡样式；课表课程块改为纯色扁平色块；底部导航栏改为细描边纯色胶囊 + 主色选中态。\n4. 课程色板调整为更柔和的低饱和配色；浅色与深夜模式同步优化。\n5. 其余功能与增量更新保持不变。",
-  "publishedAt": "2026-12-21 12:52"
+  "notes": "1. 优化「我的」页面 UI/UX：统一 16dp 圆角卡片、16dp 内边距、12dp 卡片间距与 16dp 页面边距。\n2. 教务账号卡片重排：状态徽章、学号与同步信息更清晰；「立即同步课表」主按钮与「重新登录」描边按钮等宽等高，退出收至右上角。\n3. 外观设置改为三等分分段控件，选中态橙色填充 + 深色文字，并配浅色/深夜/自动小图标。\n4. 设置入口精简为「版本更新」一项，去掉导出到系统日历功能；关于卡片应用介绍完整显示，不再截断；隐私与安全说明默认收起可展开。\n5. 更新检测与通道修复：固定读取正式版独立仓库清单，支持绕过 raw 缓存与 jsDelivr 镜像回退。\n6. 版本号更新为 v1.0.7（versionCode 81）。",
+  "publishedAt": "2026-12-21 16:41"
 }
