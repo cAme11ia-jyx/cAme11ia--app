@@ -15,8 +15,8 @@
 ### 体验版
 
 - **`experience.json`** —— 体验版 App「检查更新」读取的清单：[查看清单](experience.json) · [直链](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/experience.json)
-- **当前体验版**：`1.0.8`（versionCode 95，包名 `app.yike.timetable.personal`，应用名「大医精诚·体验版」，图标底色与正式版一致，可与正式版同时安装）—— [下载体验版 APK](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.8.apk)
-- **旧 WebView 个性化版升级**：已安装的旧个性化版可直接在 App 内「检查更新」，会读取旧清单 `cAme11ia-personal-cdn/personal.json`（versionCode 已提到 94）并覆盖安装为本体验版；升级后由本仓库 `experience.json` 接管后续更新。
+- **当前体验版**：`1.0.9`（versionCode 96，包名 `app.yike.timetable.personal`，应用名「大医精诚·体验版」，图标底色与正式版一致，可与正式版同时安装）—— [下载体验版 APK](https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.9.apk)
+- **旧 WebView 个性化版升级**：已安装的旧个性化版可直接在 App 内「检查更新」，会读取旧清单 `cAme11ia-personal-cdn/personal.json`（versionCode 已提到 96）并覆盖安装为本体验版；升级后由本仓库 `experience.json` 接管后续更新。
 - 后续更新先发布到体验版，测试通过后再同步正式版与 `update.json`。
 
 ## 功能特性
