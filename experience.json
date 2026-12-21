@@ -1,17 +1,17 @@
 {
-  "versionCode": 97,
-  "versionName": "1.1.0",
+  "versionCode": 98,
+  "versionName": "1.1.1",
   "channel": "experience",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.0.apk",
-  "size": 6758604,
-  "sha256": "dbd68ebc94c906886d5e76cf04d3e4055f1364996bbb2d095380fd4547a289b1",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.1.apk",
+  "size": 6758600,
+  "sha256": "bedbf17b8d1cd791462a88a320abd775f30a76a31b0806c726a73a80273d7f32",
   "delta": {
-    "baseVersionCode": 96,
-    "baseSha256": "5a8fea1ba237223d906e2e622844769d903916d35c57a1dffcb3193d280d3276",
-    "size": 1585405,
-    "sha256": "c63e68cf85fa49ad3854d98a5e899cd7e7535f49069939c2a034f8c8533db963",
-    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.0-from-96.patch"
+    "baseVersionCode": 97,
+    "baseSha256": "dbd68ebc94c906886d5e76cf04d3e4055f1364996bbb2d095380fd4547a289b1",
+    "size": 1601767,
+    "sha256": "0bf1ca071bbd5e3c9fbd4c355727a686b99bb629ca07a37da32a9070a73fc1c8",
+    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng-experience/main/yike-experience-1.1.1-from-97.patch"
   },
-  "notes": "1. 体验版更新源迁移到独立仓库 dayi-jingcheng-experience，后续体验版更新不再写入正式版仓库。\n2. 延续「我的」页面 UI/UX 优化：统一卡片规范、分段式外观设置、更紧凑的关于卡片与设置列表组。\n3. 更新清单读取继续支持绕过 raw 缓存与 jsDelivr 镜像回退，体验版与正式版可同时安装。",
-  "publishedAt": "2026-12-21 16:17"
+  "notes": "1. 去掉「我的」页面中的「导出到系统日历」入口。\n2. 修复应用介绍文字显示不全的问题：介绍文案完整展示，不再截断。\n3. 版本号更新为 v1.1.1。",
+  "publishedAt": "2026-12-21 16:30"
 }
