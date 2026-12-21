@@ -1,17 +1,17 @@
 {
-  "versionCode": 94,
-  "versionName": "1.0.7",
+  "versionCode": 95,
+  "versionName": "1.0.8",
   "channel": "experience",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.7.apk",
-  "size": 6742220,
-  "sha256": "379a66434abf655478d9131eaca3abb17707e47c818a550e0b58a2f9d3e19158",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.8.apk",
+  "size": 6758604,
+  "sha256": "9b5a912087d7c7266a1c57d367a9f802a25706592e83dee72ef32cb2c83ea3ff",
   "delta": {
-    "baseVersionCode": 93,
-    "baseSha256": "d0b2d0e25f826b837572887db20598a264541d65f5ce242923ffc29e0ac6a78d",
-    "size": 586776,
-    "sha256": "0dc1b4412c25ac11b814643869987d276bf8bbde23e35f35fc96c5b651d56f5d",
-    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.7-from-93.patch"
+    "baseVersionCode": 94,
+    "baseSha256": "379a66434abf655478d9131eaca3abb17707e47c818a550e0b58a2f9d3e19158",
+    "size": 1601771,
+    "sha256": "3928dde369ab4c536ab4fd47f9bdaeca76946cc1f8b0e07808edbd57ee05a430",
+    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-experience-1.0.8-from-94.patch"
   },
-  "notes": "1. 体验版应用图标底色改为与正式版一致的校徽绿，桌面图标不再有蓝色底。\n2. App 内去掉「原生版」字样，只保留版本号。\n3. 延续 1.0.6 简洁中性色 UI、近期课程卡片错位修复、考试/评价按学期折叠等改进。\n4. 体验版与正式版包名不同，可同时安装；更新仍走体验版清单。",
-  "publishedAt": "2026-12-21 15:35"
+  "notes": "1. 优化「我的」页面 UI/UX：统一 16dp 圆角卡片、16dp 内边距、12dp 卡片间距与 16dp 页面边距。\n2. 教务账号卡片重排：在线状态徽章带圆点，退出收起到右上角；同步信息独立展示；「立即同步课表」主按钮与「重新登录」描边按钮等高等宽。\n3. 外观设置改为三等分分段控件，选中态橙色填充 + 深色文字，并增加浅色/深夜/自动小图标。\n4. 导出日历与版本更新合并为统一设置列表组：左侧 36dp 圆角图标，中间标题与说明，右侧操作文字与箭头；版本号改为胶囊徽章。\n5. 关于卡片更紧凑：描述最多两行，「隐私与安全说明」默认收起，点击展开；底部为悬浮 TabBar 预留足够滚动空间。",
+  "publishedAt": "2026-12-21 16:01"
 }
