@@ -2,7 +2,7 @@
   "versionCode": 80,
   "versionName": "1.0.6",
   "channel": "release",
-  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-1.0.6.apk",
+  "apkUrl": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.6.apk",
   "size": 6742196,
   "sha256": "1139493810039e54ecc2bc9d027e4d75b26ee28c75032fbdce8df4d5b177efe2",
   "delta": {
@@ -10,7 +10,7 @@
     "baseSha256": "d1ceb20b9789c730dacb93df23602f888cf69240ad533945d6fc1ef39d4b77d7",
     "size": 1585363,
     "sha256": "5510783d8964f93e9ae3acdda9f5c2237317657e7cea7ba57167773cee83a4a6",
-    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/cAme11ia--app/main/yike-1.0.6-from-79.patch"
+    "url": "https://raw.githubusercontent.com/cAme11ia-jyx/dayi-jingcheng/main/yike-1.0.6-from-79.patch"
   },
   "notes": "1. 界面配色整体简化，参考 Material 3 / Now in Android 的中性色设计：灰白底 + 纯白卡片 + 细描边 + 单一橙色强调。\n2. 移除橙色/蓝色环境光晕、液态玻璃渐变高光、按钮与卡片渐变，界面更干净耐看。\n3. 今日课程卡改为简洁白卡样式；课表课程块改为纯色扁平色块；底部导航栏改为细描边纯色胶囊 + 主色选中态。\n4. 课程色板调整为更柔和的低饱和配色；浅色与深夜模式同步优化。\n5. 其余功能与增量更新保持不变。",
   "publishedAt": "2026-12-21 12:52"
